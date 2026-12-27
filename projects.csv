@@ -1,0 +1,21 @@
+﻿项目名称,项目介绍,资源类型,研究主题,开放程度,使用许可,项目主页,源代码／数据地址
+数字红楼梦 · 诸本原页检索,"在九种影印材料的 12,630 张原页中检索文句、比照批语，用固定链接重开所引位置。",检索平台,版本校勘、原页引证,免费在线使用,代码 MIT。文档、原创元数据及索引 CC BY-SA 4.0。影像 CNE 1.0，版权未评估，项目注明限非营利学术比勘。,https://digitalhongloumeng.com/,https://github.com/oushiei120/digital-hongloumeng
+紅樓夢知識平台,按回目查看哪些人物在同一段中出现，也能从人名进入人物关系网络。,检索平台,人物关系、全文检索,免费在线使用,代码 GPL-3.0-or-later。文档 CC BY 4.0。数据一般为 CC BY-NC 4.0，按单项声明优先。,https://textoria.cclin.cc/red-chamber-dream/,https://github.com/cclintw/red-chamber-dream
+红楼梦 · 人物事件地理图鉴,据《红楼梦脂评汇校本》前八十回整理，可按回查找人物、事件与地点。,检索平台,人物关系、空间地理、脂批,免费在线使用,未查明复用许可。,https://wangweilong334.github.io/hongloumeng/,https://github.com/wangweilong334/hongloumeng
+红楼诗词,按回目或诗句找诗词、判词和谜语，展开查看上下文、脂批与注释。,专题读本,诗词、脂批,免费在线使用,未查明复用许可。现代注释须另核。,https://honglou.andreagao.com,https://github.com/gytcrt/honglou-shici
+红楼智问,通过段落编号从问答返回对应原文，也可在本地检索正文、查看人物关系。,研究工具,全文检索、人物关系,公开下载，需本地部署，模型问答另收费,代码 MIT。音乐不在代码许可内，文本等另核。,https://github.com/Veteran-xxy/honglou-zhiwen,https://github.com/Veteran-xxy/honglou-zhiwen
+乔利英译《红楼梦》两卷,在线阅读或下载乔利英译本。项目主页通向第一卷，数据地址通向第二卷。,电子文本,翻译、海外红学,免费阅读、公开下载,两卷均标明美国公有领域。其他地区另核，分发时另查平台条款。,https://www.gutenberg.org/ebooks/9603,https://www.gutenberg.org/ebooks/9604
+紅樓夢 · Dream of the Red Chamber 中英对照排版,可查看中英段落对应表，并自行生成对照读本。第五十六回之后只排中文。,研究工具,翻译、文本对齐,公开下载，需本地构建,未查明仓库整体许可。原文、译文与配图分开核对。,https://github.com/old-world-books/dream,https://github.com/old-world-books/dream
+《红楼梦》中日文化负载表达平行语料,按物质文化、社会习俗等五类查找中日对译用例。项目注明日译文取自伊藤漱平译本。,数据集,翻译、海外红学,公开下载,未查明数据集复用许可。日译文权利另核。,https://github.com/mira-jiayuan/RedChamber-ZHJA-Parallel,https://github.com/mira-jiayuan/RedChamber-ZHJA-Parallel/blob/main/RedChamber-ZHJA-Parallel.csv
+红楼梦人物关系图谱,边读章回边查贾府世系、四大家族和人物关系，可按阅读进度隐藏后续情节。,互动图谱,人物关系、全文检索,免费在线使用,代码及整理的人物资料 MIT。原文来自维基文库，字体另有许可。,https://honglou.wolfholo.com,https://github.com/TheWiseWolfHolo/hongloumeng-graph
+HonglouData 人物与关系数据,可在线查人物，也能下载 248 条人物记录和 555 条关系记录，绘制自己的关系图。,数据集,人物关系,免费在线使用、公开下载,结构化数据 CC BY 4.0，按作者要求署名 hongloudata.com。仓库另附 MIT 软件许可。,https://hongloudata.com,https://github.com/mrwhon/red-chamber-data
+红楼梦图谱 · Dream of the Red Chamber Atlas,从人物别名定位到家族谱系，再查看关联事件、判词及不同类型的关系。,互动图谱,人物关系、诗词,免费在线使用,代码 MIT。人物条目及引文的复用许可待核。,https://iihao.github.io/honglou-atlas/,https://github.com/iihao/honglou-atlas
+Chinese Literature · 红楼梦专页,从家谱进入人物条目，结合判词注解和插图阅读，适合多语种导读。,专题读本,人物关系、海外红学,免费在线使用,代码 MIT。项目自制的注释、插图等内容 CC BY-NC 4.0。,https://dreamofxm.github.io/chinese-literature/red-chamber/,https://github.com/DreamOfXM/chinese-literature
+大观园 · 三维游园,从园图走进院落，跟随人物和情节游园，可切换季节与时辰。,三维展示,空间地理,免费在线使用,代码 MIT。所用 Poly Haven 贴图为 CC0，其他素材依各自声明。,https://mizzlelover.github.io/daguanyuan-3d/,https://github.com/mizzlelover/daguanyuan-3d
+红楼梦情绪地景图,按回查阅人物活动与院落的情绪变化。情绪强度由编者赋值，可从第二十七回读起。,互动图谱,空间地理、人物关系,免费在线使用,仓库 MIT。单项资料适用范围待核。,https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/,https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map
+A Map of Prospect Garden,点击不同地点阅读英文解说，考察园林空间与小说象征意义的关系。,互动图谱,空间地理、海外红学,免费在线使用,未查明复用许可。底图及插图另核。,https://elizabethcarney.github.io/red-chamber/,https://github.com/elizabethcarney/red-chamber
+数字红楼 · 大观园鸟瞰,从全园鸟瞰切换到步行视角，比较院落布局及游览路线。模型体现创作者对小说空间的理解。,三维展示,空间地理,免费在线使用,未查明复用许可。,https://alanhou.github.io/red-chamber/explore.html,https://github.com/alanhou/red-chamber
+清孙温绘全本红楼梦图,浏览小说情节对应画面，为人物服饰、园林和器物研究寻找图像线索。,图像集,绘画艺术,免费在线浏览,未查明扫描图及站点的复用许可。,https://changren-wcr.github.io/sunwen/,https://github.com/changren-wcr/sunwen
+《红楼梦》家具语义数据与分析脚本,可下载家具分类和语义分析结果，查看作者如何把器物与人物活动、空间联系起来。,数据集,物质文化、空间地理,公开下载,Zenodo 记录标注 CC BY 4.0，第三方文本另核。,https://doi.org/10.5281/zenodo.18293967,https://zenodo.org/records/18293967
+臺大開放式課程《紅樓夢》,从课程目录选看人物、神话、叙事等专题，并查找配套讲义。,课程,文学导读,公开课程,台大开放课程一般采用 CC BY-NC-SA 台湾版，具体讲义及视频按单项声明。,https://ocw.aca.ntu.edu.tw/courses/101S120,
+又見大觀：《紅樓夢》中的烏托邦,从大观园的规划、建筑与人物居所入手，了解空间安排如何参与小说叙事。,课程,空间地理、文学导读,公开课程,课程页标明 CC BY-NC-SA 3.0 台湾版，另有注明者除外。,https://ocw.aca.ntu.edu.tw/courses/mooc0055,
