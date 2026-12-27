@@ -5,19 +5,19 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>红楼梦数字人文开放数据聚合平台</title>
 <meta name="description" content="查找可直接下载的《红楼梦》数字人文研究数据与开源工具，了解获取方式与使用许可。">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
 <link rel="stylesheet" href="hub.css">
 <script defer src="hub.js"></script>
 </head>
 <body id="top">
 <header><div class="wrap top">
-  <a class="brand" href="./"><span class="seal">紅</span>数字红楼梦<span class="hub">HUB</span></a>
+  <h1><a class="brand" href="./"><img src="mark.svg" width="46" height="46" alt="">红楼梦数字人文开放数据聚合平台</a></h1>
   <nav><button id="policy">收录原则</button><a download href="projects.csv">下载目录 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M3 13v4h14v-4"/></svg></a>
     <button id="recommend" class="primary" aria-haspopup="dialog">推荐收录</button>
   </nav>
 </div></header>
 <main class="wrap">
   <section class="intro">
-    <h1>红楼梦数字人文<wbr>开放数据聚合平台</h1>
     <p>本平台旨在收录完全开源开放的研究工具，以及可免登录、免费下载的研究数据。<br>不纳入商业或半开放数据库。授权不明的资料会标注“复用许可未明”。</p>
   </section>
   <section aria-label="资源目录">
@@ -73,10 +73,11 @@
   <form id="suggestForm">
     <label for="projectLink">粘贴项目仓库或数据链接</label>
     <input id="projectLink" type="url" required autofocus maxlength="2048" placeholder="https://" autocomplete="url">
-    <button class="primary" type="submit">打开邮件草稿 ↗</button>
+    <p class="delivery">链接将通过 FormSubmit 转发至平台邮箱。</p>
+    <button class="primary" type="submit">提交推荐</button>
     <p id="suggestStatus" role="status"></p>
   </form>
 </dialog>
-<footer class="wrap"><span>数字红楼梦 · 开放数据目录</span><a href="#top">返回顶部 ↑</a></footer>
+<footer class="wrap"><span>红楼梦数字人文开放数据聚合平台</span><a href="#top">返回顶部 ↑</a></footer>
 </body>
 </html>

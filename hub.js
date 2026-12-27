@@ -188,7 +188,7 @@ async function init() {
 }
 init();
 
-// 沿用主站公开反馈地址，表单只在浏览器内组装邮件。
+// 使用主站的公开反馈邮箱。只有用户提交时才向 FormSubmit 发送链接。
 const recipient = 'oushieiwzr@gmail.com';
 const projectLink = get('projectLink');
 const statusLine = get('suggestStatus');
@@ -197,15 +197,49 @@ projectLink.oninput = () => {
   projectLink.setCustomValidity('');
   statusLine.textContent = '';
 };
-get('suggestForm').onsubmit = e => {
+const submitButton = get('suggestForm').querySelector('button[type=submit]');
+get('suggestForm').onsubmit = async e => {
   e.preventDefault();
+  if (submitButton.disabled) return;
   const link = projectLink.value.trim();
-  if (!/^https?:\/\//i.test(link)) {
-    projectLink.setCustomValidity('请粘贴以 https:// 或 http:// 开头的公开链接');
+  const url = new URL(link);
+  if (!['https:', 'http:'].includes(url.protocol) || url.username || url.password) {
+    projectLink.setCustomValidity('请填写不含账号密码的 HTTP 或 HTTPS 公开链接');
     projectLink.reportValidity();
     return;
   }
-  statusLine.textContent = '若未打开邮件应用，请将链接发送至 ' + recipient;
-  location.href = 'mailto:' + recipient + '?subject=' + encodeURIComponent('数字红楼梦 Hub 推荐收录') +
-    '&body=' + encodeURIComponent(link);
+  projectLink.readOnly = true;
+  submitButton.disabled = true;
+  submitButton.textContent = '正在提交…';
+  statusLine.textContent = '';
+  try {
+    const response = await fetch('https://formsubmit.co/ajax/' + recipient, {
+      method: 'POST',
+      headers: {Accept:'application/json'},
+      credentials: 'omit',
+      referrerPolicy: 'origin',
+      signal: AbortSignal.timeout(15000),
+      body: new URLSearchParams({
+        _subject: '【' + document.title + '】推荐收录',
+        _captcha: 'false',
+        _template: 'table',
+        message: link
+      })
+    });
+    const result = await response.json();
+    if (/activat|confirm your email/i.test(result?.message || '')) {
+      statusLine.textContent = '平台邮箱待确认，请稍后重试。';
+    } else if (response.ok && (result?.success === true || result?.success === 'true')) {
+      projectLink.value = '';
+      statusLine.textContent = '推荐已提交，感谢分享！';
+    } else {
+      throw new Error('转发服务未确认接收');
+    }
+  } catch {
+    statusLine.textContent = '未能确认提交结果。请稍后重试，或将链接发送至 ' + recipient;
+  } finally {
+    projectLink.readOnly = false;
+    submitButton.disabled = false;
+    submitButton.textContent = '提交推荐';
+  }
 };
