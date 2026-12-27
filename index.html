@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>红楼梦数字人文开放数据聚合平台</title>
+<meta name="description" content="查找可直接下载的《红楼梦》数字人文研究数据与开源工具，了解获取方式与使用许可。">
+<link rel="stylesheet" href="hub.css">
+<script defer src="hub.js"></script>
+</head>
+<body id="top">
+<header><div class="wrap top">
+  <a class="brand" href="./"><span class="seal">紅</span>数字红楼梦<span class="hub">HUB</span></a>
+  <nav><button id="policy">收录原则</button><a download href="projects.csv">下载目录 <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M3 13v4h14v-4"/></svg></a></nav>
+</div></header>
+<main class="wrap">
+  <section class="intro">
+    <h1>红楼梦数字人文<wbr>开放数据聚合平台</h1>
+    <p>本平台旨在收录完全开源开放的研究工具，以及可免登录、免费下载的研究数据。<br>不纳入商业或半开放数据库。授权不明的资料会标注“复用许可未明”。</p>
+  </section>
+  <section aria-labelledby="directory">
+    <div class="filters">
+      <label class="search"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input type="search" id="q" aria-label="搜索资源" placeholder="搜索项目、主题或文件格式" autocomplete="off">
+      </label>
+      <select id="kind" aria-label="资源类型"><option value="">全部资源类型</option></select>
+      <select id="theme" aria-label="研究主题"><option value="">全部研究主题</option></select>
+    </div>
+    <div class="summary"><h2 id="directory">资源目录</h2><span id="count" role="status">正在读取目录…</span><button id="reset" hidden>清空筛选</button></div>
+    <div id="results"></div>
+    <p id="empty" hidden>没有符合条件的项目，请更换关键词或清空筛选。</p>
+    <p id="error" role="alert" hidden>暂时无法读取目录。<a href="projects.csv" download>下载 CSV 目录</a></p>
+  </section>
+</main>
+<template id="card">
+  <article>
+    <div class="meta"><span class="type"></span><span class="topics"></span></div>
+    <h3></h3><p class="introText"></p>
+    <dl><dt>开放程度</dt><dd class="access"></dd><dt>使用许可</dt><dd class="license"></dd></dl>
+    <div class="links">
+      <a class="home" target="_blank" rel="noopener noreferrer">项目主页 <span aria-hidden="true">↗</span></a>
+      <a class="source" target="_blank" rel="noopener noreferrer">源代码／数据 <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
+</template>
+<dialog aria-labelledby="policyTitle">
+  <form method="dialog"><button aria-label="关闭">×</button></form>
+  <h2 id="policyTitle">收录原则</h2>
+  <p>我们参考 <a href="https://www.go-fair.org/fair-principles/" target="_blank" rel="noopener noreferrer">FAIR 原则 ↗</a>，帮助读者发现、获取、交换和复用研究资料。目录收录不代表项目通过了完整的 FAIR 评估。</p>
+  <h3>核心资料可以直接取得</h3>
+  <p>无需注册、付费或单独申请，即可获取核心数据或工具源码。只开放部分样例、仅能在线浏览及商业数据库均不收录。</p>
+  <h3>下载条件与复用许可分开说明</h3>
+  <p>数据可以下载但授权不明确时，目录标明“复用许可未明”。引用、修改或再发布前，请核对原项目声明。代码许可不自动涵盖文本、图像和数据。</p>
+</dialog>
+<footer class="wrap"><span>数字红楼梦 · 开放数据目录</span><a href="#top">返回顶部 ↑</a></footer>
+</body>
+</html>
