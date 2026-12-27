@@ -70,13 +70,10 @@
 <dialog id="suggestion" aria-labelledby="suggestTitle">
   <form method="dialog"><button aria-label="关闭">×</button></form>
   <h2 id="suggestTitle">推荐收录</h2>
-  <p>欢迎推荐可免费、免登录获取完整数据或源码的项目。商业及半开放数据库暂不收录。</p>
   <form id="suggestForm">
-    <label>项目名称<input id="projectName" required maxlength="100" placeholder="填写项目名称"></label>
-    <label>源代码或数据地址<input id="projectLink" type="url" required maxlength="600" placeholder="https://" autocomplete="url"></label>
-    <label>推荐理由 <small>选填</small><textarea id="reason" rows="3" maxlength="400" placeholder="能用它做什么？数据格式或许可有哪些说明？"></textarea></label>
-    <p class="hint">将打开邮件草稿。请核对后自行发送，推荐项目经审核后收录。</p>
-    <div class="actions"><button class="primary" type="submit">打开邮件草稿 ↗</button><button id="copy" type="button">复制推荐信息</button></div>
+    <label for="projectLink">粘贴项目仓库或数据链接</label>
+    <input id="projectLink" type="url" required autofocus maxlength="2048" placeholder="https://" autocomplete="url">
+    <button class="primary" type="submit">打开邮件草稿 ↗</button>
     <p id="suggestStatus" role="status"></p>
   </form>
 </dialog>

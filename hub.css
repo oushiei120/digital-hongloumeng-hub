@@ -110,13 +110,11 @@ h1{font-size:22px}
 .entry dl{margin:0 0 12px}
 .entry .introText{margin-bottom:9px}
 #suggestForm label{display:block;font-weight:600;margin-top:16px}
-#suggestForm input,textarea{display:block;background:#fffefa;color:var(--ink);border:1px solid #cfc9bf;border-radius:4px;margin-top:5px;width:100%;font:400 15px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;padding:9px 12px}
-#suggestForm input:focus,textarea:focus{border-color:var(--red);outline:1px solid var(--red)}
-textarea{resize:vertical}
-#suggestForm small,.hint,#suggestStatus{color:var(--muted);font-size:13px;font-weight:400;overflow-wrap:anywhere}
-.actions{display:flex;gap:16px;align-items:center;margin-top:18px;flex-wrap:wrap}
-.actions button{font-size:14px}
-#copy{color:var(--red)}
+#suggestForm input{display:block;background:#fffefa;color:var(--ink);border:1px solid #cfc9bf;border-radius:4px;margin-top:5px;width:100%;font:400 15px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;padding:9px 12px}
+#suggestForm input:focus{border-color:var(--red);outline:1px solid var(--red)}
+#suggestion{width:min(90%,450px)}
+#suggestForm .primary{width:100%;margin-top:18px}
+#suggestStatus{font-size:13px;overflow-wrap:anywhere}
 #suggestStatus:empty{display:none}
 @media(max-width:760px){
 .top{height:auto;min-height:64px;flex-wrap:wrap;padding:10px 0;gap:10px}
@@ -141,7 +139,4 @@ nav .primary{padding:7px 10px}
 .top .primary{position:absolute;right:5%;top:14px}
 .top nav svg{display:block}
 .top nav a{margin-left:auto}
-.actions{gap:10px}
-.actions button{font-size:13px}
-.actions .primary{padding:10px}
 }

@@ -190,39 +190,22 @@ init();
 
 // 沿用主站公开反馈地址，表单只在浏览器内组装邮件。
 const recipient = 'oushieiwzr@gmail.com';
-const form = get('suggestForm');
+const projectLink = get('projectLink');
 const statusLine = get('suggestStatus');
 get('recommend').onclick = () => get('suggestion').showModal();
-form.oninput = e => {
-  e.target.setCustomValidity('');
+projectLink.oninput = () => {
+  projectLink.setCustomValidity('');
   statusLine.textContent = '';
 };
-function recommendation() {
-  const name = get('projectName').value.trim();
-  const link = get('projectLink').value.trim();
-  const reason = get('reason').value.trim();
-  if (!name) get('projectName').setCustomValidity('请填写项目名称');
-  if (!/^https?:\/\//i.test(link)) get('projectLink').setCustomValidity('请填写以 https:// 或 http:// 开头的公开链接');
-  if (!form.reportValidity()) return;
-  const body = ['项目名称　' + name, '源代码或数据地址　' + link];
-  if (reason) body.push('推荐理由　' + reason);
-  return {subject:'【数字红楼梦 Hub 推荐收录】' + name, body:body.join('\r\n')};
-}
-form.onsubmit = e => {
+get('suggestForm').onsubmit = e => {
   e.preventDefault();
-  const draft = recommendation();
-  if (!draft) return;
-  statusLine.textContent = '如未打开邮件应用，可复制推荐信息后发送至 ' + recipient;
-  location.href = 'mailto:' + recipient + '?subject=' + encodeURIComponent(draft.subject) +
-    '&body=' + encodeURIComponent(draft.body);
-};
-get('copy').onclick = async () => {
-  const draft = recommendation();
-  if (!draft) return;
-  try {
-    await navigator.clipboard.writeText(draft.subject + '\n\n' + draft.body);
-    statusLine.textContent = '已复制。请通过邮箱发送至 ' + recipient;
-  } catch {
-    statusLine.textContent = '请手动复制上面的内容，发送至 ' + recipient;
+  const link = projectLink.value.trim();
+  if (!/^https?:\/\//i.test(link)) {
+    projectLink.setCustomValidity('请粘贴以 https:// 或 http:// 开头的公开链接');
+    projectLink.reportValidity();
+    return;
   }
+  statusLine.textContent = '若未打开邮件应用，请将链接发送至 ' + recipient;
+  location.href = 'mailto:' + recipient + '?subject=' + encodeURIComponent('数字红楼梦 Hub 推荐收录') +
+    '&body=' + encodeURIComponent(link);
 };
